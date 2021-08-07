@@ -12,11 +12,8 @@ see [https://github.com/wting/autojump](https://github.com/wting/autojump)
 sudo apt install autojump
 ```
 
-## Use autojump in bash
-add the following line in `.bashrc`
+## Use autojump in bash/zsh
+add the following line in `.bashrc` or `.zshrc`
 ```
 source /usr/share/autojump/autojump.sh on startup
 ```
-
-## Use autojump in zsh
-see .zshrc
