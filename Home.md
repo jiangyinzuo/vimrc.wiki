@@ -3,6 +3,7 @@ Welcome to the Vimrc wiki!
 Some tutorials:
 - [vimtricks](https://vimtricks.com/)
 - https://www.commands.dev/
+- [nvim-neorocks/nvim-best-practices](https://github.com/nvim-neorocks/nvim-best-practices)
 
 ## Vim vs. Neovim
 
