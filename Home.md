@@ -21,3 +21,8 @@ Text editors, instead, are suitable for chaotic development environments, e.g. m
 In 2024/6/2, the number of GitHub stars for [Zed](https://github.com/zed-industries/zed) has surpassed Vim.
 
 ![text-editor-github-stars-2024-06-02](https://github.com/jiangyinzuo/vimrc/assets/40995042/bf69a265-2010-4fda-819f-a0b324b0f224)
+
+## Other Softwares' vimrc
+
+`.ideavimrc` and `.obsidian.vimrc` are removed since
+https://github.com/jiangyinzuo/vimrc/commit/63c033020c5055963381812ad7e812964f786f9a
