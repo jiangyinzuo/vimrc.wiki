@@ -1,9 +1,10 @@
 Welcome to the Vimrc wiki!
 
-Some tutorials:
+## Tutorials & Tricks
 - [vimtricks](https://vimtricks.com/)
 - https://www.commands.dev/
 - [nvim-neorocks/nvim-best-practices](https://github.com/nvim-neorocks/nvim-best-practices)
+- [有什么使用 Vim 的小技巧可以分享？ - 手刀的回答 - 知乎](https://www.zhihu.com/question/636018229/answer/3370201942)
 
 ## Vim vs. Neovim
 
